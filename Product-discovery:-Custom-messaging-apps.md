@@ -84,6 +84,18 @@ To launch a conversation with a messenger app, Launch Chat needs to know
 | Username Android launch intent | N/A |
 | Username launch URL | https://signal.me/#eu/[username] ([Reference](https://signal.miraheze.org/wiki/Signal.me_URLs)) |
 
+### SMS
+| Property | Value |
+| :---:    | :---: |
+| App name | SMS |
+| App icon file (optional) | To be decided |
+| Does the app support conversations with phone numbers, usernames, or both? | Phone numbers |
+| Does the app support launching by intent or URL, or both? | Intent only |
+| Phone number Android launch intent | smsto:[phone-number]?body=[message] ([Reference](https://developer.android.com/guide/components/intents-common#SendMessage)) |
+| Phone number launch URL | N/A |
+| Username Android launch intent | N/A |
+| Username launch URL | N/A |
+
 
 
 
